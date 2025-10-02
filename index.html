@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kígyós Játék</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 SNAKE </h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>NEHÉZSÉG</label>
+                <div class="difficulty-btns">
+                    <button class="diff-btn active" data-level="easy">Könnyű</button>
+                    <button class="diff-btn" data-level="medium">Közepes</button>
+                    <button class="diff-btn" data-level="hard">Nehéz</button>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <label>KÍGYÓ SZÍNE</label>
+                <input type="color" id="colorPicker" value="#4facfe">
+            </div>
+        </div>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div class="score-board">
+                <div>Pontszám: <span id="score">0</span></div>
+                <div>Legjobb: <span id="highScore">0</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-over" id="gameOver">
+        <h2>VÉGE A JÁTÉKNAK!</h2>
+        <p style="font-size: 1.5em; margin: 20px 0;">Pontszámod: <span id="finalScore">0</span></p>
+        <button onclick="restartGame()">Új játék</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
